@@ -4,7 +4,7 @@ Zippto started midnight to 4 AM grocery delivery in 4 cities and gave free deliv
 
 | What | Where |
 |---|---|
-| Live dashboard | `<paste your Streamlit Cloud link here>` |
+| Live dashboard | `[<paste your Streamlit Cloud link here>](https://zippto-night-owl-shivam.streamlit.app/)` |
 | Full report (PDF) | [report/Zippto_Night_Owl_Report.pdf](report/Zippto_Night_Owl_Report.pdf) |
 | One page CFO memo | [report/CFO_Memo.pdf](report/CFO_Memo.pdf) |
 | The 12 answers with their SQL | [outputs/answers.md](outputs/answers.md), queries in [sql/03_answers.sql](sql/03_answers.sql) |
