@@ -1,0 +1,5 @@
+experiment_group,day_night,orders,gmv,discount,goods_margin_22pct,delivery_fee,net_revenue,rider_cost,packaging,cm_before_store,night_store_cost,cm_per_order,cm_total,cm_after_refund
+control,Day,71512,574.03,11.69,123.72,15.0,138.72,34.81,7.0,96.9,0.0,96.9,6929791.0,86.46
+control,Night,13589,474.54,10.97,101.99,25.0,126.99,58.0,7.0,61.99,70.3,-8.31,-112991.0,-21.29
+free_delivery,Day,72871,576.54,11.76,124.25,15.0,139.25,34.81,7.0,97.44,0.0,97.44,7100523.0,87.05
+free_delivery,Night,15754,475.54,10.73,102.26,0.0,102.26,58.0,7.0,37.26,70.17,-32.91,-518522.0,-45.78

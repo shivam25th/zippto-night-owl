@@ -1,0 +1,3 @@
+Damped additive Holt-Winters, weekly seasonality, trained on 56 launch nights.
+Backtest (train 42 nights, test 14): MAPE 3.1% vs seasonal-naive 3.9%
+Last 4 actual weeks: [3538, 3637, 3567, 3538]

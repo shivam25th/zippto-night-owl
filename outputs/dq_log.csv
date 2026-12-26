@@ -1,0 +1,17 @@
+step,issue,rows_affected,rows_before,rows_after,fix
+0,Raw rows loaded (orders.csv),340249,340249,340249,none
+1,"Timestamps in UTC (legacy_pos, ISO ...Z) mixed with IST",102224,340249,340249,"Converted UTC to IST (+5:30) before working out hour, night flag and date"
+2,"City spelling variants (Bombay, bengaluru , BLR, Gurgaon, Hyd ...)",102359,340249,340249,13 spellings mapped to 4 cities; store table city used
+2,Check: mapped city differs from store city,0,340249,340249,"none found, mapping matches stores.csv"
+3,Duplicate rows: exact copies of another raw row,1133,,,Removed (counted inside step 4)
+4,Duplicate rows: same order_id (exact copies plus resends from the other system),3702,340249,336547,Kept 1 row per order_id (app preferred)
+5,  of which refund rows,123,,,Removed
+6,"Test orders (is_test, T ids, C_TEST_QA, GMV 1), unique after dedup",900,336547,335647,Removed
+7,  raw test rows incl. their duplicates,917,,,
+8,"Refunds stored as negative GMV order rows (status REFUNDED, id ends in R)",10005,335647,325642,"Moved to fct_refunds, joined to parent order; abs(gmv) = refund amount"
+9,Refunds whose parent order is missing / not delivered (check),0,,,"none, every refund links to a delivered order"
+10,Refund larger than order GMV (check),0,,,none
+11,Cancelled orders (no delivery time),8661,325642,316981,Excluded from delivered-order analysis (kept in fct_orders_all)
+12,Customer not in experiment_assignment (check),0,,,Only C_TEST_QA (already removed)
+13,Night orders at non night stores or before launch (check),0,,,none after UTC fix
+14,"Delivered orders, final clean count",316981,,,

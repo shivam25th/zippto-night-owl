@@ -1,0 +1,5 @@
+city,users,night_orders_per_night,cm_pre_per_order,night_cm_per_week_today,cm_per_week_fee25_4stores,cm_per_week_fee25_2stores_85pct_demand
+Bengaluru,14374,171.0,60.56,-2227.0,8174.0,29488.0
+Gurugram,7527,85.0,61.37,-33172.0,-28095.0,-1341.0
+Hyderabad,7458,87.0,64.1,-32987.0,-25481.0,881.0
+Mumbai,12641,149.0,63.8,-10553.0,2233.0,24438.0

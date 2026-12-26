@@ -1,0 +1,7 @@
+data/raw/
+data/*.duckdb
+data/*.duckdb.wal
+__pycache__/
+.streamlit/secrets.toml
+.claude/
+outputs/pipeline_log.txt
